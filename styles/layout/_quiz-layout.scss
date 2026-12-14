@@ -1,0 +1,51 @@
+@use "../abstracts/mixins" as mix;
+
+.quiz {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  gap: 2.5rem;
+
+  @include mix.respond(tablet) {
+    max-width: 640px;
+    margin-inline: auto;
+    gap: 4rem;
+    padding: 0;
+  }
+
+  @include mix.respond(desktop) {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 128px;
+    max-width: 1160px;
+    margin-inline: auto;
+  }
+}
+
+.welcome__container,
+.question__container {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  flex: 1;
+}
+
+.welcome__container {
+  gap: 1rem;
+  @include mix.respond(desktop) {
+    gap: 3rem;
+  }
+}
+
+.welcome__container--header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--heading-color);
+}
+
+fieldset {
+  border: none;
+  width: 100%;
+}

@@ -1,0 +1,30 @@
+@use "../abstracts/mixins" as mix;
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  background-image: var(--bg-image-mobile);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  @include mix.respond(tablet) {
+    background-image: var(--bg-image-tablet);
+    background-position: left top;
+  }
+
+  @include mix.respond(desktop) {
+    background-image: var(--bg-image-desktop);
+  }
+}
+
+[hidden] {
+  display: none !important;
+}

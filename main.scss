@@ -1,0 +1,23 @@
+@use "styles/base/reset";
+@use "styles/base/theme";
+@use "styles/base/typography";
+@use "styles/layout/quiz-layout";
+@use "styles/components/header";
+@use "styles/components/questions";
+@use "styles/components/progress-bar";
+@use "styles/components/score";
+
+/* SUBJECT CONTAINER */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

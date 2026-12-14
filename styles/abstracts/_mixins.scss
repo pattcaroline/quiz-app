@@ -1,0 +1,33 @@
+@use "sass:map";
+
+$breakpoints: (
+  tablet: 768px,
+  desktop: 1024px,
+);
+
+@mixin respond($bp) {
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin preset($level, $weight: medium, $italic: false) {
+  font-family: var(--font-primary);
+  font-size: var(--text-preset-#{$level}-size);
+  line-height: var(--text-preset-#{$level}-lh);
+  letter-spacing: var(--letter-spacing);
+
+  @if $weight {
+    font-weight: var(--weight-#{$weight});
+  }
+
+  @if $italic {
+    font-style: var(--font-italic);
+  }
+}

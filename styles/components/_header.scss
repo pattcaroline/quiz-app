@@ -1,0 +1,121 @@
+@use "../abstracts/mixins" as mix;
+
+/* THEME and TOGGLE Container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+
+  @include mix.respond(tablet) {
+    max-width: 640px;
+    margin-inline: auto;
+    padding: 2rem 0;
+  }
+
+  @include mix.respond(desktop) {
+    max-width: 1160px;
+    margin-inline: auto;
+  }
+}
+
+/* TOGGLE SWITCH  */
+.toggle__container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  @include mix.respond(tablet) {
+    gap: 1rem;
+  }
+}
+
+.theme__icon {
+  width: var(--toggle-icon-mobile);
+  height: var(--toggle-icon-mobile);
+  color: var(--icon-color);
+  transition: color 0.3s ease;
+
+  @include mix.respond(tablet) {
+    width: var(--toggle-icon-tablet);
+    height: var(--toggle-icon-tablet);
+  }
+}
+
+/* Toggle Switch Track */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+}
+
+/* Hide native checkbox visually, but keep it accessible */
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Switch Outer Track - pill shape purple background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: var(--purple-600);
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+/* Switch Inner Circle - Thumb */
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* CHECKED State: slide thumb to the right */
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+/* Keyboard Focus state */
+.toggle-switch input:focus-visible + .slider {
+  outline: 2px solid var(--purple-600);
+  outline-offset: 2px;
+}
+
+/* THEME Container */
+.header__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--heading-color);
+}
+
+.theme-image-bg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+
+.theme-image-bg img {
+  width: 25px;
+  height: auto;
+
+  @include mix.respond(tablet) {
+    width: var(--subject-icon-tablet);
+    height: var(--subject-icon-tablet);
+    padding: 0.25rem;
+  }
+}

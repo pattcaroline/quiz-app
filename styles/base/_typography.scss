@@ -1,0 +1,37 @@
+@use "../abstracts/mixins" as mix;
+
+.preset-1 {
+  @include mix.preset(1);
+}
+
+.preset-2-medium {
+  @include mix.preset(2);
+}
+
+.preset-2-light {
+  @include mix.preset(2, light);
+}
+
+.preset-3 {
+  @include mix.preset(3);
+}
+
+.preset-4 {
+  @include mix.preset(4);
+}
+
+.preset-5-medium {
+  @include mix.preset(5);
+
+  color: var(--subheading-color);
+}
+
+.preset-5-regular {
+  @include mix.preset(5, regular);
+}
+
+.preset-6 {
+  @include mix.preset(6, regular, true);
+
+  color: var(--subheading-color);
+}

@@ -1,0 +1,31 @@
+/**************** PROGRESS BAR *********************/
+
+progress {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 1rem;
+  padding: 4px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--subject-item);
+  overflow: hidden;
+}
+
+/* Chrome, Safari, and Edge track (background) */
+progress::-webkit-progress-bar {
+  background-color: var(--subject-item);
+}
+
+/* Chrome, Safari, and Edge fill (value) */
+progress::-webkit-progress-value {
+  background-color: var(--purple-600);
+  border-radius: 999px;
+}
+
+/* Firefox fill (value) */
+progress::-moz-progress-bar {
+  background-color: var(--purple-600);
+  border-radius: 104px;
+}

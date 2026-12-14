@@ -1,0 +1,58 @@
+@use "../abstracts/mixins" as mix;
+
+.score__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+
+  @include mix.respond(tablet) {
+    gap: 2rem;
+  }
+
+  @include mix.respond(desktop) {
+    flex: 1;
+    max-width: 100%;
+  }
+}
+
+.score__container-result {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--subject-item);
+  padding: 2rem;
+  gap: 1rem;
+  border-radius: 12px;
+
+  @include mix.respond(tablet) {
+    padding: 3rem;
+    gap: 2.5rem;
+  }
+
+  @include mix.respond(desktop) {
+    border-radius: 1.5rem;
+  }
+}
+
+.score-total {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+
+  @include mix.respond(tablet) {
+  }
+}
+
+.score-total h1 {
+  color: var(--heading-color);
+}
+
+.score-total h2 {
+  color: var(--subheading-color);
+}
