@@ -12,9 +12,9 @@ This is a solution to the [Frontend quiz app challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
+- [Getting started](#getting-started)
 
 ## Overview
 
@@ -36,72 +36,108 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it.
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Frontend Quiz App desktop preview](./assets/images/live-quiz-app.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- [GitHub Repository](https://github.com/pattcaroline/quiz-app)
+- [Live Demo](https://pattcaroline.github.io/quiz-app/)
 
 ## My process
 
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
+- SCSS
 - Flexbox
-- CSS Grid
 - Mobile-first workflow
-- [Styled Components](https://styled-components.com/) - For styles
+- Vanilla JavaScript (ES6+)
+- JSON
+- VITE
+- Git GitHub
+- GitHub Actions (CI/CD)
+- GitHub Pages
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+This project challenged me to go beyond building a static interface and develop a fully interactive application using vanilla JavaScript.
 
-To see how you can add code snippets, see below:
+Some of the key concepts I practiced include:
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
+- DOM manipulation and dynamic content rendering.
+- Event handling and event delegation.
+- Managing application state, including selected answers, question progression, and scoring.
+- Form validation and preventing unintended user interactions.
+- Fetching and processing JSON data.
+- Debugging JavaScript logic and CSS specificity issues.
+- Organizing SCSS into reusable partials for better maintainability.
 
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
+This was also my first complex project using SCSS. Separating styles into components, layouts, and reusable utilities helped me maintain a more organized codebase.
 
-```js
-const proudOfThisFunc = () => {
-  console.log("🎉");
-};
-```
+Another important milestone was learning how to use Git, Vite, and GitHub Actions to automate the build and deployment process instead of manually uploading files to GitHub.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+I plan to continue strengthening my JavaScript skills, particularly in the following areas:
 
-### Useful resources
+- Form handling and validation.
+- Application state management.
+- Writing reusable and maintainable functions.
+- Handling edge cases and errors.
+- Accessibility and keyboard navigation.
+- Git workflows and automated deployment.
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+My goal is to apply these concepts to future projects while gradually building more complex frontend applications.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+I used ChatGPT and Claude as learning and mentorship tools throughout this project.
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+They assisted me with code reviews, debugging, refactoring JavaScript functions, understanding CSS specificity, and improving application state management.
+
+I also used AI guidance to learn Git workflows, configure Vite, and set up automated deployment through GitHub Actions.
+
+My focus was on understanding the reasoning behind the suggested improvements and applying that knowledge independently in future projects.
 
 ## Author
 
 - Frontend Mentor - [@pattcaroline](https://www.frontendmentor.io/profile/pattcaroline)
 - Twitter - [@pattcaroline22](https://x.com/pattcaroline22)
+
+## Getting started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pattcaroline/quiz-app.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd quiz-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
